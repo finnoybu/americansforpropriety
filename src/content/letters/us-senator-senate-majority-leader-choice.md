@@ -1,13 +1,13 @@
 ---
 title: "To a US Senator: vote for my choice for Senate Majority Leader"
-summary: "Democrats won the Senate on November 3. The caucus picks its leader by secret ballot in early December, and that person becomes Majority Leader in January. Tell your senator who you want in the job and why."
+summary: "Democrats won the Senate on November 3. The caucus picks its leader by secret ballot in December, and that person becomes Majority Leader in January. The race is now contested. Tell your senator who you want in the job and why."
 audience: "US Senator"
 issue: "democracy-and-voting"
 aiDrafted: true
-updatedAt: 2026-11-08
+updatedAt: 2026-11-15
 deadline: 2026-12-01
-deadlineLabel: "Senate Democratic leadership vote expected early December"
-vehicle: "Senate Democratic caucus leadership election (secret ballot, expected early December 2026)"
+deadlineLabel: "Senate Democratic leadership vote scheduled for December 1"
+vehicle: "Senate Democratic caucus leadership election (secret ballot, scheduled for December 1, 2026)"
 choices:
   - token: "leader_choice"
     label: "Your choice for Senate Majority Leader"
@@ -17,7 +17,7 @@ choices:
 
 > **Who this is for.** Only senators in the Democratic caucus vote for Majority Leader. That includes independents who caucus with Democrats, and it includes the senators-elect who won on November 3 and take office in January. If both of your senators are Republicans, they don't get a vote. Send this to a Democratic senator-elect from your state instead, through their campaign or transition contact, if you have one.
 >
-> **Where things stand (November 8, 2026).** Democrats will hold somewhere between 54 and 56 seats in January. Chuck Schumer says he will be re-elected leader, and reporting says he has the votes. At least five incoming senators said during their campaigns that they would not back him. The ballot is secret and a simple majority wins. Your letter is worth sending whoever you support, including the front-runner: it tells your senator what their constituents expect from the person who will run the Senate.
+> **Where things stand (November 15, 2026).** The race is contested. Sen. Chris Van Hollen of Maryland announced on November 12 that he is running against Chuck Schumer, the current Democratic leader. Schumer says he has the votes to stay on as leader. The incoming caucus will hold at least 55 seats, and the Alaska Senate race is still being counted. Punchbowl News reports the election is scheduled for December 1, the earliest date caucus rules allow. The ballot is secret. Your letter is worth sending whoever you support: it tells your senator what their constituents expect from the person who will run the Senate.
 >
 > **Personalize** the paragraph about your choice. One or two concrete reasons in your own words carry more weight than a list.
 
