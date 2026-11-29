@@ -4,13 +4,13 @@ summary: "The US and Israel began striking Iran on February 28, 2026. Congress n
 audience: "US Senator"
 issue: "foreign-policy-and-war-powers"
 aiDrafted: true
-updatedAt: 2026-11-22
+updatedAt: 2026-11-29
 deadline: 2026-12-11
 deadlineLabel: "Government funding bill due December 11"
 vehicle: "December government funding bill (Iran offensive-operations funding amendment) and Iran war powers resolutions"
 ---
 
-> **Where things stand (November 22, 2026).** On November 19 the Senate rejected the House-passed Iran war powers resolution, 48 to 51. Three Republicans (Collins, Murkowski, Paul) voted for it and one Democrat (Fetterman) voted against. Current government funding expires December 11. Sens. Gillibrand, Duckworth, and Warren plan an amendment to the funding bill that would stop new spending on offensive operations in Iran while keeping US troops able to defend themselves. Congress is out the week of Thanksgiving, so the funding fight will move fast once it returns.
+> **Where things stand (November 29, 2026).** On November 19 the Senate rejected the House-passed Iran war powers resolution, 48 to 51. Three Republicans (Collins, Murkowski, Paul) voted for it and one Democrat (Fetterman) voted against. Current government funding expires December 11, and Congress returns from its Thanksgiving recess this week with no bipartisan deal yet. The administration is asking Congress for an additional $350 billion in defense funding. Sen. Tim Kaine is drafting language that would bar funds for offensive operations against Iran without congressional authorization while still paying for defensive operations. Sens. Gillibrand, Duckworth, and Warren are also working on an amendment to the funding bill to cut off money for the war. Majority Leader Thune has said he is open to negotiating but wants replenishing weapons stockpiles to be part of any deal.
 >
 > **Personalize.** If you or someone in your family serves, or you've felt the war's cost directly (fuel prices, a deployed relative, a business hit by shipping disruptions), say so. Senators on Foreign Relations and Armed Services carry particular weight on this issue.
 >
