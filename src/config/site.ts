@@ -36,13 +36,13 @@ export const issueOrder = [
 
 // On the home page, surface a curated subset; the full list lives at /issues.
 export const homepageIssueOrder = [
+  "healthcare",
+  "foreign-policy-and-war-powers",
+  "democracy-and-voting",
   "economy-and-tax-fairness",
   "labor-and-wages",
-  "healthcare",
   "housing",
+  "civil-rights-and-immigration",
   "reproductive-rights",
   "climate-and-energy",
-  "democracy-and-voting",
-  "civil-rights-and-immigration",
-  "foreign-policy-and-war-powers",
 ] as const;

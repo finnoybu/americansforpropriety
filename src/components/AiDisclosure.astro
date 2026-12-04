@@ -1,8 +1,8 @@
 ---
-// Disclosure shown on letters and posts with `aiDrafted: true`.
+// Disclosure shown on letters, briefs, and posts with `aiDrafted: true`.
 // Policy: /editorial-standards#ai
 interface Props {
-  kind: "letter template" | "post";
+  kind: "letter template" | "post" | "brief";
 }
 const { kind } = Astro.props;
 ---

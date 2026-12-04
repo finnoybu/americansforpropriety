@@ -58,6 +58,11 @@ const briefs = defineCollection({
     authors: z.array(z.string()).default([]),
     readingMinutes: z.number().default(6),
     draft: z.boolean().default(false),
+    // True when researched and written by the scheduled AI updates. Shows the
+    // "Drafted by AI" disclosure (see editorial standards, 03).
+    aiDrafted: z.boolean().default(false),
+    // Set when a published brief is revised after a later development.
+    updatedAt: z.coerce.date().optional(),
   }),
 });
 
