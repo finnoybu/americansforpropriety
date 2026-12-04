@@ -71,7 +71,7 @@ keyBills:
   - name: "State ballot measures"
     chamber: "state"
     summary: "Constitutional amendments protecting abortion access have passed in KS, MI, OH, VT, CA, KY, AZ, MO, others since Dobbs."
-    status: "Nov 2026 ballots include pro-access measures in Nevada and Virginia and a Missouri measure that would re-restrict access, reversing its 2024 amendment"
+    status: "Nov 3, 2026 results: Missouri voters rejected repeal of their 2024 amendment; Nevada and Virginia approved constitutional protections; Idaho's statutory rights measure failed"
   - name: "State shield laws"
     chamber: "state"
     summary: "Statutory protection for providers and patients against out-of-state legal action; enacted in CA, NY, MA, CT, IL, CO, others."
