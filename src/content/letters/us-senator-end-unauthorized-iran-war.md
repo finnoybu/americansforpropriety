@@ -4,13 +4,13 @@ summary: "The US and Israel began striking Iran on February 28, 2026. Congress n
 audience: "US Senator"
 issue: "foreign-policy-and-war-powers"
 aiDrafted: true
-updatedAt: 2026-11-29
+updatedAt: 2026-12-04
 deadline: 2026-12-11
 deadlineLabel: "Government funding bill due December 11"
 vehicle: "December government funding bill (Iran offensive-operations funding amendment) and Iran war powers resolutions"
 ---
 
-> **Where things stand (November 29, 2026).** On November 19 the Senate rejected the House-passed Iran war powers resolution, 48 to 51. Three Republicans (Collins, Murkowski, Paul) voted for it and one Democrat (Fetterman) voted against. Current government funding expires December 11, and Congress returns from its Thanksgiving recess this week with no bipartisan deal yet. The administration is asking Congress for an additional $350 billion in defense funding. Sen. Tim Kaine is drafting language that would bar funds for offensive operations against Iran without congressional authorization while still paying for defensive operations. Sens. Gillibrand, Duckworth, and Warren are also working on an amendment to the funding bill to cut off money for the war. Majority Leader Thune has said he is open to negotiating but wants replenishing weapons stockpiles to be part of any deal.
+> **Where things stand (December 4, 2026).** On November 19 the Senate rejected the House-passed Iran war powers resolution, 48 to 51. Three Republicans (Collins, Murkowski, Paul) voted for it and one Democrat (Fetterman) voted against. Government funding expires December 11 and no deal has been announced. On December 1, Sens. Tammy Duckworth, Tim Kaine, and Jeff Merkley announced an amendment to the funding bill that would bar Pentagon money for any use of force against Iran, including the naval blockade, until Congress authorizes it. It exempts self-defense, intelligence activities, non-operational help to allies, and evacuating Americans. Rep. Pat Ryan filed a House version on December 3. Sen. Patty Murray, the top Democrat on Appropriations, is drafting a stopgap that would mostly keep current funding through March. Appropriations Chair Susan Collins has said she is open to reasonable limits on supplemental money for offensive operations in Iran, while the administration has asked for $350 billion in additional defense funding. The new Congress, with Democratic majorities in both chambers, convenes in early January.
 >
 > **Personalize.** If you or someone in your family serves, or you've felt the war's cost directly (fuel prices, a deployed relative, a business hit by shipping disruptions), say so. Senators on Foreign Relations and Armed Services carry particular weight on this issue.
 >
@@ -28,7 +28,7 @@ Both chambers voted for Iran war powers measures earlier this year: the Senate i
 
 I'm asking you to:
 
-1. **Support an amendment to the December funding bill** that bars new money for offensive operations in Iran, while making sure our troops can still defend themselves.
+1. **Support the Duckworth-Kaine-Merkley amendment to the December funding bill**, or language like it, that bars money for the use of force against Iran, including the blockade, without congressional authorization, while making sure our troops can still defend themselves.
 2. **Vote for every Iran war powers resolution** that comes before the Senate, and support bringing one up early in the 120th Congress.
 3. **Oppose further war funding** that is not tied to a congressional authorization, including supplemental requests sent outside the regular appropriations process.
 4. **Demand a public accounting** of the war's costs, casualties, and legal basis, through hearings in the Foreign Relations and Armed Services committees.
