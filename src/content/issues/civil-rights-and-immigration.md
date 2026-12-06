@@ -146,6 +146,8 @@ timeline:
     event: "DOJ Civil Rights Division loses roughly 75% of its attorneys; ICE detention reaches a record of about 73,000 people in January."
   - date: "2026"
     event: "Louisiana v. Callais narrows the reach of Voting Rights Act Section 2."
+  - date: "2026"
+    event: "A federal judge in Boston vacates a DHS policy requiring refugees without green cards to return to custody one year after admission (December 4)."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

@@ -60,10 +60,10 @@ keyBills:
     chamber: "federal"
     summary: "Transmission, EV charging, transit, broadband, water infrastructure; included grid resilience funding."
     status: "Enacted Nov 2021; multi-year deployment underway"
-  - name: "BUILDER Act / permitting reform"
+  - name: "Bipartisan American Affordability and Jobs Act (permitting reform)"
     chamber: "federal"
-    summary: "Various proposals to streamline NEPA review, accelerate transmission siting, and create federal backstop authority for interregional lines."
-    status: "Partial enactment in FY24 NDAA; SPEED Act passed House Dec 2025, stalled in Senate"
+    summary: "Streamlines NEPA review, limits the time to sue, bars revoking most issued permits, expands FERC's backstop authority to site high-voltage transmission, and requires data centers to pay for the grid capacity they use."
+    status: "Earlier partial reforms in the FY24 NDAA and the House-passed SPEED Act (Dec 2025). Enacted: passed the Senate Nov 19, 2026 (62-33) and the House Dec 1 (249-176); signed Dec 3, 2026"
   - name: "Methane Emissions Reduction Program"
     chamber: "federal"
     summary: "IRA-funded waste emissions charge on methane from oil and gas operations above a threshold; would have been the first US federal price on a greenhouse gas."
@@ -130,7 +130,7 @@ timeline:
   - date: "2025"
     event: "A CRA disapproval (March) strikes the EPA rule implementing the IRA methane charge; OBBBA (July) then amends Clean Air Act §136 to delay the charge to 2034 — it never takes effect. OBBBA also rolls back the IRA's clean-energy tax credits, ending EV credits and phasing out wind and solar credits. Insurance-market withdrawal accelerates in CA, FL, LA."
   - date: "2026"
-    event: "EPA finalizes rescission of the CO2 endangerment finding (February). Courts enjoin a set of federal offshore-wind and clean-energy permitting actions."
+    event: "EPA finalizes rescission of the CO2 endangerment finding (February). Courts enjoin a set of federal offshore-wind and clean-energy permitting actions. Congress passes the Bipartisan American Affordability and Jobs Act, a broad permitting overhaul, and the President signs it on December 3."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []
