@@ -64,7 +64,11 @@ keyBills:
   - name: "Iran war funding amendment (Duckworth-Kaine-Merkley; Ryan in the House)"
     chamber: "federal"
     summary: "Amendment to the December 2026 government funding bill barring Pentagon funds for use of force against Iran, including the naval blockade, until Congress authorizes it. Self-defense, intelligence, and evacuations are exempt."
-    status: "Announced Dec 1, 2026 (Senate) and Dec 3 (House); not yet voted on. Funding expires Dec 11"
+    status: "Announced Dec 1, 2026 (Senate) and Dec 3 (House). Left out of the stopgap passed Dec 11, which runs to March 19, 2027; Sen. Barrasso objected to a vote on it"
+  - name: "H.R.11244: FY2027 National Defense Authorization Act"
+    chamber: "federal"
+    summary: "Annual defense policy bill. The House-Senate compromise authorizes about $1.14 trillion, sets no limits on Iran war operations, and requires a report on the war's costs."
+    status: "Compromise text released Dec 8, 2026; a House procedural rule for it failed 197-224 on Dec 10. Not yet passed by either chamber"
   - name: "War Powers Resolution Modernization Act"
     chamber: "federal"
     summary: "Strengthens the War Powers Resolution: expedited withdrawal procedures, clearer hostilities definitions, sunset provisions on use of force."
@@ -163,6 +167,8 @@ timeline:
     event: "Senate rejects the House-passed Iran war powers resolution, 48-51, on November 19."
   - date: "2026-12"
     event: "Sens. Duckworth, Kaine, and Merkley announce an amendment to the December funding bill barring Pentagon funds for force against Iran without congressional authorization."
+  - date: "2026-12"
+    event: "Congress passes a stopgap through March 19, 2027 with no limits on Iran war funding. The compromise FY2027 defense authorization bill, released December 8, also has no Iran war limits but requires a report on the war's costs."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

@@ -4,7 +4,7 @@ summary: "The full House elects its Speaker on the floor on January 3, 2027, and
 audience: "US Representative"
 issue: "democracy-and-voting"
 aiDrafted: true
-updatedAt: 2026-11-19
+updatedAt: 2026-12-12
 deadline: 2027-01-03
 deadlineLabel: "Full House votes for Speaker on January 3"
 vehicle: "House floor vote for Speaker (January 3, 2027)"
@@ -29,7 +29,7 @@ choices:
 
 I'm writing as a constituent in {{my_city}}, {{my_state}} about your vote for Speaker of the House. When the full House elects its Speaker on January 3, I'm asking you to vote for **{{speaker_choice}}**.
 
-The Speaker sets the House's agenda, controls which bills get a vote, and leads the chamber's oversight of the executive branch. The next Speaker takes the gavel facing whatever the outgoing Congress does or doesn't settle before government funding runs out on December 11, a war in Iran that Congress never authorized, tariffs that still bypass Congress's taxing power, and millions of families paying more for health coverage since the Affordable Care Act tax credits expired.
+The Speaker sets the House's agenda, controls which bills get a vote, and leads the chamber's oversight of the executive branch. The next Speaker takes the gavel facing a government funding deadline on March 19, which the outgoing Congress set in a December stopgap, a war in Iran that Congress never authorized, tariffs that still bypass Congress's taxing power, and millions of families paying more for health coverage since the Affordable Care Act tax credits expired.
 
 I want a Speaker who will:
 

@@ -148,6 +148,8 @@ timeline:
     event: "VA releases the 2025 Veteran Suicide Prevention Report; rates remain elevated despite sustained prevention investment."
   - date: "2026-04"
     event: "VA reports the disability-claims backlog cut to roughly 83,000 at a House Veterans' Affairs Committee hearing."
+  - date: "2026-12"
+    event: "Congress passes full-year FY2027 Military Construction and VA funding in the December 11 stopgap, which also extends expiring veterans' health and housing programs through fiscal 2027."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []
