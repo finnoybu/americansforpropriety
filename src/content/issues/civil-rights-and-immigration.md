@@ -148,6 +148,8 @@ timeline:
     event: "Louisiana v. Callais narrows the reach of Voting Rights Act Section 2."
   - date: "2026"
     event: "A federal judge in Boston vacates a DHS policy requiring refugees without green cards to return to custody one year after admission (December 4)."
+  - date: "2026"
+    event: "Executive order creates a \"National Compact to Defeat Violent Crime\" (December 10), directing DOJ to draft model state laws on mandatory minimums, pretrial detention, adult prosecution of minors, and civil penalties for officials and judges; participating states get grant priority."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

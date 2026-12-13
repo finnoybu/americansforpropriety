@@ -159,6 +159,8 @@ timeline:
     event: "House advances a reworked KIDS Act, weakening KOSA's duty of care and adding preemption."
   - date: "2026"
     event: "Colorado repeals its AI Act, replacing it with the narrower SB 26-189; TAKE IT DOWN Act platform takedown obligations take effect."
+  - date: "2026"
+    event: "Salazar v. Paramount Global (December 9): a unanimous Supreme Court holds that a newsletter subscriber counts as a \"consumer\" under the 1988 Video Privacy Protection Act, reviving a suit over a tracking pixel that allegedly shared video-viewing data with Facebook."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []
