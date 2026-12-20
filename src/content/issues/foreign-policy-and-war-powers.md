@@ -68,7 +68,7 @@ keyBills:
   - name: "H.R.11244: FY2027 National Defense Authorization Act"
     chamber: "federal"
     summary: "Annual defense policy bill. The House-Senate compromise authorizes about $1.14 trillion, sets no limits on Iran war operations, and requires a report on the war's costs."
-    status: "Compromise text released Dec 8, 2026; a House procedural rule for it failed 197-224 on Dec 10. Not yet passed by either chamber"
+    status: "Compromise text released Dec 8, 2026. Failed in the House 205-216 on Dec 16 (under suspension, after two failed rule votes) and in the Senate on Dec 20, when a procedural vote to advance it got 56 of the 60 votes needed (56-42), over the lack of Iran war limits. Left to the 120th Congress"
   - name: "War Powers Resolution Modernization Act"
     chamber: "federal"
     summary: "Strengthens the War Powers Resolution: expedited withdrawal procedures, clearer hostilities definitions, sunset provisions on use of force."
@@ -169,6 +169,8 @@ timeline:
     event: "Sens. Duckworth, Kaine, and Merkley announce an amendment to the December funding bill barring Pentagon funds for force against Iran without congressional authorization."
   - date: "2026-12"
     event: "Congress passes a stopgap through March 19, 2027 with no limits on Iran war funding. The compromise FY2027 defense authorization bill, released December 8, also has no Iran war limits but requires a report on the war's costs."
+  - date: "2026-12"
+    event: "The FY2027 defense authorization bill fails in the House (205-216, December 16) and the Senate (56-42, December 20), as Democrats insist on limits on offensive operations in Iran. The new Congress must start over."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

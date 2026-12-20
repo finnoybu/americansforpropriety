@@ -137,6 +137,8 @@ timeline:
     event: "ACA enhanced premium subsidies expire Jan 1; House passes a three-year extension Jan 8 (230-196), which stalls in the Senate."
   - date: "2026"
     event: "Nebraska begins OBBBA Medicaid work-reporting requirements May 1, the first state to do so."
+  - date: "2026"
+    event: "Congress clears the Health Care Extenders and Improvement Act in December: hospital price transparency written into law with larger fines from 2028, PBM spread pricing banned in Medicaid managed care, Medicaid DSH cuts delayed to 2028."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

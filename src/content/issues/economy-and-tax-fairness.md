@@ -117,6 +117,8 @@ timeline:
     event: "Washington enacts a 9.9% tax on income over $1M (effective tax year 2028) — the first state to act on a high-income surtax after years of proposals."
   - date: "2026"
     event: "A California ballot initiative for a 5% one-time tax on net worth above $1B qualifies for the November 2026 ballot."
+  - date: "2026"
+    event: "Congress passes the first full farm bill since 2018 in December, delaying for two years the 2025 law's requirement that most states pay part of SNAP benefit costs."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []
