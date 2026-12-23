@@ -119,6 +119,8 @@ timeline:
     event: "A California ballot initiative for a 5% one-time tax on net worth above $1B qualifies for the November 2026 ballot."
   - date: "2026"
     event: "Congress passes the first full farm bill since 2018 in December, delaying for two years the 2025 law's requirement that most states pay part of SNAP benefit costs."
+  - date: "2026"
+    event: "President Trump signs the farm bill into law on December 23."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

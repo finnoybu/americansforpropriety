@@ -4,13 +4,13 @@ summary: "The US and Israel began striking Iran on February 28, 2026. Congress n
 audience: "US Senator"
 issue: "foreign-policy-and-war-powers"
 aiDrafted: true
-updatedAt: 2026-12-20
+updatedAt: 2026-12-23
 deadline: 2027-03-19
 deadlineLabel: "Next government funding deadline March 19"
 vehicle: "March 2027 government funding bill and FY2027 defense authorization bill (Iran offensive-operations limits), and Iran war powers resolutions"
 ---
 
-> **Where things stand (December 20, 2026).** The outgoing Congress ended its year without any limit on the Iran war. The President signed a stopgap on December 12 that funds most of the government through March 19, 2027, with no Iran limits; Sen. Barrasso objected to a vote on Sen. Duckworth's amendment cutting off money for offensive operations. The annual defense authorization bill then failed, with the lack of Iran limits a central objection. The House rejected the compromise bill, 205 to 216, on December 16, and early on December 20 a Senate procedural vote to advance it failed, 56 to 42, short of the 60 needed, with Democrats blocking it over the lack of limits on offensive operations in Iran. On November 19 the Senate rejected the House-passed Iran war powers resolution, 48 to 51. The new Congress, with Democratic majorities in both chambers, convenes January 3 and will have to write a new defense bill. The next funding deadline is March 19.
+> **Where things stand (December 23, 2026).** The outgoing Congress ended its year without any limit on the Iran war. The President signed a stopgap on December 12 that funds most of the government through March 19, 2027, with no Iran limits; Sen. Barrasso objected to a vote on Sen. Duckworth's amendment cutting off money for offensive operations. The annual defense authorization bill then failed, with the lack of Iran limits a central objection. The House rejected the compromise bill, 205 to 216, on December 16, and early on December 20 a Senate procedural vote to advance it failed, 56 to 42, short of the 60 needed, with Democrats blocking it over the lack of limits on offensive operations in Iran. On November 19 the Senate rejected the House-passed Iran war powers resolution, 48 to 51, and on December 10 the House passed another one, sponsored by Rep. Thomas Massie, 213 to 208. On December 22, Sen. Jack Reed, the incoming chairman of the Armed Services Committee, said he has asked Defense Secretary Hegseth to testify on the war on January 12, in public and in a closed session, with more hearings to follow; the Pentagon has not said whether Hegseth will appear. The new Congress, with Democratic majorities in both chambers, convenes January 3 and will have to write a new defense bill. The next funding deadline is March 19.
 >
 > **Personalize.** If you or someone in your family serves, or you've felt the war's cost directly (fuel prices, a deployed relative, a business hit by shipping disruptions), say so. Senators on Foreign Relations and Armed Services carry particular weight on this issue.
 >
