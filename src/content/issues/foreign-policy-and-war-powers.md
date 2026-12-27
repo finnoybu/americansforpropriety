@@ -175,6 +175,8 @@ timeline:
     event: "The FY2027 defense authorization bill fails in the House (205-216, December 16) and the Senate (56-42, December 20), as Democrats insist on limits on offensive operations in Iran. The new Congress must start over."
   - date: "2026-12"
     event: "Sen. Jack Reed, the incoming Armed Services chairman, asks Defense Secretary Hegseth to testify on the Iran war on January 12, 2027, in public and closed sessions, with further hearings planned. The Pentagon has not said whether he will appear."
+  - date: "2026-12"
+    event: "U.S. amphibious training near Cuba and the President's remarks about the island prompt lawmakers in both parties to warn, December 25-26, that any attack would require congressional authorization."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

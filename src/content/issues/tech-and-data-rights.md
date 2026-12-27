@@ -161,6 +161,8 @@ timeline:
     event: "Colorado repeals its AI Act, replacing it with the narrower SB 26-189; TAKE IT DOWN Act platform takedown obligations take effect."
   - date: "2026"
     event: "Salazar v. Paramount Global (December 9): a unanimous Supreme Court holds that a newsletter subscriber counts as a \"consumer\" under the 1988 Video Privacy Protection Act, reviving a suit over a tracking pixel that allegedly shared video-viewing data with Facebook."
+  - date: "2026-12"
+    event: "Congress passes the Export Controls Modernization Act of 2026 without a no vote (Senate unanimously December 20, House 331-0 December 21), limiting advanced AI chip sales to China. The President says December 27 he will not sign it but will let it become law."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []
