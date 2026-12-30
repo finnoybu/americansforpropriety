@@ -139,6 +139,8 @@ timeline:
     event: "Nebraska begins OBBBA Medicaid work-reporting requirements May 1, the first state to do so."
   - date: "2026"
     event: "Congress clears the Health Care Extenders and Improvement Act in December: hospital price transparency written into law with larger fines from 2028, PBM spread pricing banned in Medicaid managed care, Medicaid DSH cuts delayed to 2028."
+  - date: "2026"
+    event: "Federal judges strike down parts of CMS's rule narrowing the Medicaid work requirement exemption for medically frail people: a Massachusetts court on Oct 29 and a Maryland court on Dec 28. The work requirements themselves still take effect Jan 1, 2027."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []

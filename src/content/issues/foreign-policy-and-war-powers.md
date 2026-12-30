@@ -177,6 +177,8 @@ timeline:
     event: "Sen. Jack Reed, the incoming Armed Services chairman, asks Defense Secretary Hegseth to testify on the Iran war on January 12, 2027, in public and closed sessions, with further hearings planned. The Pentagon has not said whether he will appear."
   - date: "2026-12"
     event: "U.S. amphibious training near Cuba and the President's remarks about the island prompt lawmakers in both parties to warn, December 25-26, that any attack would require congressional authorization."
+  - date: "2026-12"
+    event: "The United States strikes Cuba overnight on December 28 without congressional authorization. Sen. Kaine says the new majorities will move on war powers resolutions and limits on funding for unauthorized wars, and House Democratic Leader Jeffries says House Democrats will advance a Cuba war powers resolution; some Republicans back the strikes, while others ask for more information or hearings."
 relatedBriefs: []
 relatedLetters: []
 relatedActions: []
